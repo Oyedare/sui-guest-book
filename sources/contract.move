@@ -8,9 +8,9 @@ module contract::contract {
     use std::string::{Self, String};
     use std::vector;
 
-    const EMessageTooLong: u64 = 0;
-    const EMessageEmpty: u64 = 1;
-    const EAuthorEmpty: u64 = 2;
+    // const EMessageTooLong: u64 = 0;
+    // const EMessageEmpty: u64 = 1;
+    // const EAuthorEmpty: u64 = 2;
 
     
     public struct Message has store {
